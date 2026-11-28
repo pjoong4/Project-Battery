@@ -160,3 +160,16 @@ python -m venv .venv
 ## 발표 자료
 
 [YOLO 배터리 분류 모델 발표 PPT (PDF)](YOLO%20배터리%20분류%20모델%20발표%20PPT.pdf)
+
+## 데이터셋 (Dataset)
+
+본 프로젝트는 Roboflow Universe에 공개된 아래 4개의 데이터셋을 결합하여 학습에 사용했습니다. 모든 원본 데이터셋은 **CC BY 4.0** 라이선스를 따릅니다.
+
+| 데이터셋 이름 | 출처 (Roboflow Universe) | 제작자 (Workspace) | 라이선스 |
+| :--- | :--- | :--- | :--- |
+| **battery** (`battery-g0e7j`) | [바로가기](https://universe.roboflow.com/s-workspace-zd1is/battery-g0e7j) | `s-workspace-zd1is` (Roboflow user) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **battery** (`battery-92tmi`) | [바로가기](https://universe.roboflow.com/-mceqr/battery-92tmi) | `-mceqr` (Roboflow user) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **battery_last** | [바로가기](https://universe.roboflow.com/s-workspace-zd1is/battery_last) | `s-workspace-zd1is` (Roboflow user) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **battery_last 2-1** | [바로가기](https://universe.roboflow.com/s-workspace-zd1is/battery_last-2-1) | `s-workspace-zd1is` (Roboflow user) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+* **변경 사항:** 4개 데이터셋 병합 및 클래스 통합, 학습을 위한 데이터 전처리 및 증강(Augmentation) 적용 *
