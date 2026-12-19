@@ -17,7 +17,8 @@ YOLOv8 기반으로 배터리의 외형을 탐지하고, 웹캠 영상에서 탐
 ```text
 Project-Battery/
 ├── UI/
-│   └── scanUI.py                 # VoltScan 데스크톱 UI 및 웹캠 추론
+│   ├── scanUI.py                 # VoltScan 데스크톱 UI 및 웹캠 추론
+│   └── screenshot.png            # UI 실행 화면 스크린샷
 ├── model/
 │   ├── battery1/                 # 데이터셋: images, labels, data.yaml 등
 │   ├── battery2/
@@ -60,6 +61,8 @@ python -m venv .venv
 ```powershell
 .\.venv\Scripts\python.exe UI/scanUI.py
 ```
+
+![VoltScan UI 실행 화면 (기본 데모 모드)](UI/screenshot.png)
 
 1. 사이드바의 **YOLO (.pt) 모델 선택** 버튼을 누릅니다.
 2. 저장소에 포함된 `model/runs/detect/train-4/weights/best.pt` 등의 학습 가중치를 선택합니다.
